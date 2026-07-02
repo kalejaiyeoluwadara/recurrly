@@ -1,12 +1,15 @@
-import { View, Text } from 'react-native'
+import { Text } from 'react-native'
 import React from 'react'
+import { SafeAreaView } from "react-native-safe-area-context";
+import { cssInterop } from "nativewind";
 
-const Page = () => {
+cssInterop(SafeAreaView, { className: "style" });
+const Insights = () => {
   return (
-    <View>
-      <Text>Page</Text>
-    </View>
+    <SafeAreaView className="flex-1 items-center bg-background justify-center">
+      <Text className="text-foreground">Insights</Text>
+    </SafeAreaView>
   )
 }
 
-export default Page
+export default Insights
